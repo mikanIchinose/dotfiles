@@ -7,11 +7,11 @@
 
 buildNpmPackage {
   pname = "pen-cli";
-  version = "0.3.21";
+  version = "0.3.22";
 
   src = ./.;
 
-  npmDepsHash = "sha256-R7X281TmDANzGWRjTkc90SfaXKzUZiV0QX56epm33wg=";
+  npmDepsHash = "sha256-FWKkIZzLRsiBQxxLS8RZw9KnarrDi51McDykj6ZxcRw=";
 
   nodejs = nodejs_24;
 
