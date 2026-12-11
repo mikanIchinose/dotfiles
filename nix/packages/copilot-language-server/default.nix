@@ -6,11 +6,11 @@
 
 buildNpmPackage {
   pname = "copilot-language-server";
-  version = "1.579.0";
+  version = "1.580.1";
 
   src = ./.;
 
-  npmDepsHash = "sha256-gBg1Zv8+zEPg6gaKSBZXcFFK1eBKf8pyxy/uRu2ykXY=";
+  npmDepsHash = "sha256-l9W5iu7+HfHOzpZH8JpPrqW8+EuiW+5NJzjlQzprWxA=";
 
   nodejs = nodejs_24;
 
