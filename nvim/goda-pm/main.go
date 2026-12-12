@@ -23,7 +23,7 @@ func main() {
 		if err != nil {
 			return nil, err
 		}
-		return &pm.ConfigReturn{Plugins: r.Plugins, StateLines: r.StateLines, Ftplugins: t.Ftplugins}, nil
+		return &pm.ConfigReturn{Plugins: r.Plugins, CheckFiles: []string{"$BASE_DIR/goda.toml"}, StateLines: r.StateLines, Ftplugins: t.Ftplugins}, nil
 	})
 	b.Main()
 }

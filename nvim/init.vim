@@ -69,11 +69,16 @@ function s:goda_install() abort
   call goda_pm#async_ext_action('installer', 'install')
 endfunction
 command! GodaInstall call s:goda_install()
+" goda.toml などを保存したら状態ファイルを作り直す（反映は再起動後）
+autocmd BufWritePost *.toml,*.vim,*.go
+      \ : if !goda_pm#check_files()->empty()
+      \ |   call goda_pm#make_state()
+      \ | endif
 filetype plugin indent on " goda-pm の状態ファイルが切るので、有効に戻す
 syntax on
 
 " treesitter で色を付ける。パーサとハイライトのルールは Nix で入れる（nix/hosts/common/home.nix の treesitterLangs）
-autocmd FileType go,gomod,gosum,gowork lua vim.treesitter.start()
+autocmd FileType go,gomod,gosum,gowork,scala lua vim.treesitter.start()
 
 " コマンドライン補完
 " 入力するたびに補完候補のポップアップを出す（: と / と ?）
