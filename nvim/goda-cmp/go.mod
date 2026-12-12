@@ -8,4 +8,4 @@ require (
 	github.com/Shougo/goda-cmp.vim v0.6.0
 )
 
-require github.com/Shougo/goda.vim v0.9.0 // indirect
+require github.com/Shougo/goda.vim v0.9.0
