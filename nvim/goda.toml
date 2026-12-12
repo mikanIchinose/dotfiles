@@ -33,7 +33,7 @@ repo = 'Shougo/goda-cmp-ui-native.vim'
 [[plugins]]
 repo = 'Shougo/goda-fi.vim'
 lua_add = '''
-  vim.keymap.set("n", "<Leader>f", function() vim.fn["goda_fi#start"]({ sources = { "filerec" } }) end, { desc = "find file" })
+  vim.keymap.set("n", "<Leader>f", function() vim.fn["goda_fi#start"]({ sources = { "fileexternal" } }) end, { desc = "find file" })
   vim.keymap.set("n", "<Leader>b", function() vim.fn["goda_fi#start"]({ sources = { "buffer" } }) end, { desc = "find buf" })
 '''
 hook_post_update = '''
