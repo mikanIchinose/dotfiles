@@ -48,11 +48,15 @@ try {
   await probe.waitForFunction(() => (window as any).__slidev__?.nav);
   const steps: number[] = await probe.evaluate(async () => {
     const nav = (window as any).__slidev__.nav;
-    const out: number[] = [];
-    for (let i = 1; i <= nav.total; i++) {
-      await nav.go(i);
-      await new Promise((r) => setTimeout(r, 300));
-      out.push(nav.clicksTotal + 1);
+    // 1 周目は読み込み前のスライドで v-click を数え損ねるので、2 周目の値を使う
+    let out: number[] = [];
+    for (let pass = 0; pass < 2; pass++) {
+      out = [];
+      for (let i = 1; i <= nav.total; i++) {
+        await nav.go(i);
+        await new Promise((r) => setTimeout(r, 300));
+        out.push(nav.clicksTotal + 1);
+      }
     }
     return out;
   });
