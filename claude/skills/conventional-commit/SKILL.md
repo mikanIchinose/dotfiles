@@ -15,7 +15,8 @@ model: sonnet
 
 ```xml
 <vcs-detection>
-	<script>bash scripts/detect-vcs.sh</script>
+	<script>bash ${CLAUDE_SKILL_DIR}/scripts/detect-vcs.sh</script>
+	<important>コミット対象のリポジトリの中で実行すること。スキルのディレクトリへ cd しない。スクリプトはカレントディレクトリから上へリポジトリを探すので、cd すると "no VCS repository found" になる。</important>
 	<rule>スクリプトが "jj" を返した場合 → jj ワークフロー (references/jj.md)</rule>
 	<rule>スクリプトが "git" を返した場合 → git ワークフロー (references/git.md)</rule>
 	<important>判定後、該当するリファレンスファイルを必ず Read で読み込み、記載された手順に従うこと。自己判断でコマンドを実行しない。</important>
