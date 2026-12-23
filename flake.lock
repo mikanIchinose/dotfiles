@@ -149,11 +149,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797953567,
-        "narHash": "sha256-3EIz8lw7QfjWDO5yvECfvMsXlFZuWy3wew3YSw+nT0M=",
+        "lastModified": 1798004072,
+        "narHash": "sha256-QVsiWgW8WKEH49bIHADEPRG16HL+Iw2+PVIaAizm5Jw=",
         "owner": "modem-dev",
         "repo": "hunk",
-        "rev": "bd20fa45ab13b192e568f93b19febd580c07048b",
+        "rev": "0dc2f734daec76d78ec5369a478e796d9a49590c",
         "type": "github"
       },
       "original": {
@@ -184,11 +184,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797897763,
-        "narHash": "sha256-Pzd7eK6zyZmfj3Gy/LCI1TiIMB+H8dMauJYQ/vd2Z6o=",
+        "lastModified": 1797984179,
+        "narHash": "sha256-6BCLJzitF6expPUlMe0UravdBHb8UebIaPMizP4WrRk=",
         "owner": "nix-community",
         "repo": "neovim-nightly-overlay",
-        "rev": "9b76ae8c1f2196273b71e02674d19c1cc66f88be",
+        "rev": "0aa96bca6a5547048b2cb43c9320054fc5fbca19",
         "type": "github"
       },
       "original": {
@@ -200,11 +200,11 @@
     "neovim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797880218,
-        "narHash": "sha256-h4ReGF5/0vgY+CrPqslDuEMAi/FffWJhGg+q8bPmCVk=",
+        "lastModified": 1797943592,
+        "narHash": "sha256-XOY8oHJtXdK3dB0gQJQMf57mYt8qYt0pZLNatC/VfQo=",
         "owner": "neovim",
         "repo": "neovim",
-        "rev": "b309885071162d95d25bebed7e4a8358d8b17f07",
+        "rev": "d30edbe81ca299ca2c47f85ef86b1b53ca220b30",
         "type": "github"
       },
       "original": {
@@ -426,11 +426,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797928851,
-        "narHash": "sha256-pXkQXqGyuZ4H110nYi+pavdaaCNVsfbCxShLK3Ay378=",
+        "lastModified": 1798014919,
+        "narHash": "sha256-4m/NAlL71jUFV8QtEXgkGdoc/516M5gFCFRbtz29cYs=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "89ad41d86bb5421d52198948dcbaf30279c071cc",
+        "rev": "cbb147b0c1ba528cf4cf888be59d4b236ed0c59f",
         "type": "github"
       },
       "original": {
@@ -474,11 +474,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1797926125,
-        "narHash": "sha256-vtEIrjzxPamN7TwAxD4n+V4PIl5PbYeZtE7DG4uLWS8=",
+        "lastModified": 1798009713,
+        "narHash": "sha256-hg8RYCcpW75lAmnI44jLVIUsW51pZf8wlsvSVLfBNnA=",
         "owner": "nrslib",
         "repo": "takt",
-        "rev": "301d8ca3d7e8d104dc41a4cf3d909a3d01c0eff2",
+        "rev": "069f8fa53cf59a9c7b435e82b01da6d8596a2520",
         "type": "github"
       },
       "original": {
