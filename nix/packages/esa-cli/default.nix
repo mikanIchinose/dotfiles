@@ -6,11 +6,11 @@
 
 buildNpmPackage {
   pname = "esa-cli";
-  version = "0.5.1";
+  version = "0.5.2";
 
   src = ./.;
 
-  npmDepsHash = "sha256-Ug+0MMQQH65CvxCKmpD4X9UMGohNzzQjaWuuBJVpdMk=";
+  npmDepsHash = "sha256-5qHQ0YQ03IvXjUZNKtOJwb8SwtqtL2pdAr/5nWNqqhs=";
 
   nodejs = nodejs_24;
 
