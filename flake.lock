@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798047849,
+        "narHash": "sha256-2i31FPtlkkKcV4AMkHLDzn9FttfS43mB614vQ1CWMcY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "ed41c13dd52700787c21d860c1a916e142d2bd44",
         "type": "github"
       },
       "original": {
@@ -149,11 +149,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798004072,
-        "narHash": "sha256-QVsiWgW8WKEH49bIHADEPRG16HL+Iw2+PVIaAizm5Jw=",
+        "lastModified": 1798062845,
+        "narHash": "sha256-0uAzkAWa+t21GLDYRdcjGIFoGvEo7E6zD48IYx9sPEo=",
         "owner": "modem-dev",
         "repo": "hunk",
-        "rev": "0dc2f734daec76d78ec5369a478e796d9a49590c",
+        "rev": "0a9abcf73b4092c2bbc3ae8ecf52c591b583fe5e",
         "type": "github"
       },
       "original": {
