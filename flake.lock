@@ -474,11 +474,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1798079064,
-        "narHash": "sha256-KwuO2ZuIaTDZqAaaZR43eprGwtaml/R206ztgI58+eI=",
+        "lastModified": 1798200735,
+        "narHash": "sha256-0GHManDTWCpQUQi7ymncxd6ScLDyTr2QMYGKgSJsgRM=",
         "owner": "nrslib",
         "repo": "takt",
-        "rev": "111e02826ecd5239d1693518770805aafb5319b8",
+        "rev": "75fc2c6e58da1b7c7458a2259e9b246b5e0139e0",
         "type": "github"
       },
       "original": {
