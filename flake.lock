@@ -129,11 +129,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798249372,
-        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
+        "lastModified": 1798366254,
+        "narHash": "sha256-ch9pyThdDWHOs9VjXe6V+c+N6cGraKo5vWpSzxM32To=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
+        "rev": "e05b268846553278ff4a10ab21686c80ccd9547a",
         "type": "github"
       },
       "original": {
@@ -149,11 +149,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1798182329,
-        "narHash": "sha256-o4jPwO6IyEpgCw63Wpq0yV/IbF+1GSW1JnDDBz/cnw0=",
+        "lastModified": 1798394665,
+        "narHash": "sha256-wnxp8Vw2oHgPgCTxLeUWmtkJ+7F1bmebR5MbbW8d1ZE=",
         "owner": "modem-dev",
         "repo": "hunk",
-        "rev": "45cdfcb17a2c34d841e15f21ce26079743f6ba0f",
+        "rev": "e1a368241930201e21b3e3917f1ee98dc4528b0d",
         "type": "github"
       },
       "original": {
@@ -474,11 +474,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1798336527,
-        "narHash": "sha256-Gy29Cs3ZeA+1xhIWGkEfsrw93Sw1/MduWbyi3oA9Btw=",
+        "lastModified": 1798389579,
+        "narHash": "sha256-DjfFueU4NEoH+Oec7c7h9qZ9ZTnq6Sd96qxjFgA1lbE=",
         "owner": "nrslib",
         "repo": "takt",
-        "rev": "27940676a9c5888f05e9f922ff1d56efbeec81da",
+        "rev": "1ec7ae52fda3cb9b677e3626d643638d1924ee93",
         "type": "github"
       },
       "original": {
