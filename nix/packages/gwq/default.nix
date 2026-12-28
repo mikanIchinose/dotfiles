@@ -6,16 +6,16 @@
 
 buildGoModule rec {
   pname = "gwq";
-  version = "0.2.0";
+  version = "0.2.2";
 
   src = fetchFromGitHub {
     owner = "d-kuro";
     repo = "gwq";
     rev = "v${version}";
-    hash = "sha256-d6wr8FvUDfJDE0wsM6bM7AG0KAz9XO5u3dFZYZMFwQ8=";
+    hash = "sha256-kajCqyIBcAjE7H0w9wAfN0iBZwReI+v5RmCBzxYn06A=";
   };
 
-  vendorHash = "sha256-vohsfS3P15c6RpBPvQQ7y8ulHa5QfBkd9rK7jEtIOis=";
+  vendorHash = "sha256-m4mS8bJ0QH0efEncd1Nzqtm5+1k/84ZQogJkaqU+b4A=";
 
   subPackages = [ "cmd/gwq" ];
 
