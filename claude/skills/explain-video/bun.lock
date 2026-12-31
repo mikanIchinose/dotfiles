@@ -5,9 +5,9 @@
     "": {
       "name": "explain-video",
       "devDependencies": {
-        "@slidev/cli": "latest",
-        "@slidev/theme-default": "latest",
-        "playwright-chromium": "latest",
+        "@slidev/cli": "53.0.0",
+        "@slidev/theme-default": "0.25.0",
+        "playwright-chromium": "1.64.1",
       },
     },
   },
