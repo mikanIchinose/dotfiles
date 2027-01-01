@@ -46,9 +46,6 @@ in
       autoUpdate = true;
       upgrade = true;
       cleanup = "uninstall";
-      # Homebrew 5.1+ で `brew bundle --cleanup` に確認プロンプトが追加され、
-      # 非対話実行には --force-cleanup 等が必須になったため付与する
-      # extraFlags = [ "--force-cleanup" ];
     };
     # Homebrew 6.0 で HOMEBREW_REQUIRE_TAP_TRUST が既定有効になり、非公式 tap の
     # formula/cask は信頼登録しないとロードが拒否される。さらに `brew bundle --force-cleanup`
@@ -73,19 +70,11 @@ in
       "wezterm"
       "jetbrains-toolbox"
       "karabiner-elements"
-      "visual-studio-code@insiders"
-      "swiftformat-for-xcode"
       "docker-desktop"
-      # "claude"
       "rectangle"
       "notion-calendar"
       "arto"
     ];
-    # masApps = {
-    #   Kindle = 302584613;
-    #   Xcode = 497799835;
-    #   Bitwarden = 1352778147;
-    # };
   };
 
   system.primaryUser = username;

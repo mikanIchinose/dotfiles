@@ -17,6 +17,7 @@ in
     gws
     typst
     pandoc
+    bitwarden-cli
   ];
   home.activation = ghqLib.mkGhqActivation "personal" personalGhqRepos;
 }
